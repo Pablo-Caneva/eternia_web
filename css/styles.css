@@ -1,0 +1,714 @@
+/* Custom styles for Eternia Web */
+
+/* Ocean Adobe Color Palette - Dark Mode */
+:root {
+    --ocean-darkest: #003840;
+    --ocean-dark: #005A5B;
+    --ocean-medium: #007369;
+    --ocean-light: #008C72;
+    --ocean-lightest: #02A676;
+    
+    /* Dark mode backgrounds */
+    --ocean-bg-primary: #001a1f;
+    --ocean-bg-secondary: #002a32;
+    --ocean-bg-tertiary: #003840;
+    --ocean-bg-card: #004852;
+    --ocean-bg-elevated: #005a5b;
+    
+    /* Dark mode text colors */
+    --ocean-text-primary: #ffffff;
+    --ocean-text-secondary: rgba(255, 255, 255, 0.85);
+    --ocean-text-muted: rgba(255, 255, 255, 0.65);
+    --ocean-text-accent: #02A676;
+    
+    /* Dark mode borders and effects */
+    --ocean-border-primary: rgba(2, 166, 118, 0.2);
+    --ocean-border-secondary: rgba(255, 255, 255, 0.1);
+    --ocean-hover: rgba(2, 166, 118, 0.1);
+    --ocean-glow: rgba(2, 166, 118, 0.3);
+}
+
+/* Fix navbar positioning */
+.navbar {
+    z-index: 1020;
+    background-color: var(--ocean-darkest) !important;
+}
+
+/* Hamburger menu - Dark Mode */
+.hamburger-menu {
+    padding: 0.75rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    background-color: transparent;
+    border-radius: 0.375rem;
+    transition: all 0.3s ease;
+    min-width: 48px;
+    min-height: 48px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--ocean-border-primary);
+    cursor: pointer;
+    color: var(--ocean-text-primary);
+}
+
+.hamburger-menu:hover {
+    background-color: var(--ocean-bg-elevated);
+    transform: scale(1.05);
+    border-color: var(--ocean-lightest);
+    box-shadow: 0 0 15px var(--ocean-glow);
+}
+
+.hamburger-menu:focus {
+    box-shadow: 0 0 0 0.25rem var(--ocean-glow);
+    outline: none;
+}
+
+.hamburger-menu:active {
+    background-color: var(--ocean-bg-card);
+}
+
+/* Ensure the navbar is always visible */
+.navbar.fixed-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+
+/* Navbar container alignment */
+.navbar .container-fluid {
+    justify-content: flex-start;
+}
+
+/* Sidebar Navigation Styles - Dark Mode */
+.offcanvas-start {
+    width: 280px;
+    z-index: 1045;
+    background-color: var(--ocean-bg-tertiary);
+    border-right: 1px solid var(--ocean-border-primary);
+}
+
+.offcanvas-header {
+    background-color: var(--ocean-darkest);
+    color: var(--ocean-text-primary);
+    border-bottom: 1px solid var(--ocean-border-primary);
+}
+
+.offcanvas-title {
+    color: var(--ocean-text-primary);
+}
+
+.btn-close {
+    filter: invert(1);
+    opacity: 0.8;
+}
+
+.btn-close:hover {
+    opacity: 1;
+}
+
+.nav-link {
+    padding: 1rem 1.5rem;
+    color: var(--ocean-text-muted);
+    border-bottom: 1px solid var(--ocean-border-secondary);
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--ocean-bg-elevated);
+    color: var(--ocean-text-primary);
+    border-bottom-color: var(--ocean-border-primary);
+    box-shadow: inset 4px 0 0 var(--ocean-lightest);
+}
+
+.nav-link:hover {
+    background-color: var(--ocean-hover);
+}
+
+.nav-link i {
+    width: 20px;
+}
+
+/* Main Content Styles - Dark Mode */
+#mainContent {
+    min-height: calc(100vh - 56px); /* Adjust for fixed navbar height */
+    background: linear-gradient(135deg, var(--ocean-bg-primary) 0%, var(--ocean-bg-secondary) 100%);
+}
+
+/* Body padding for fixed navbar - Dark Mode */
+body {
+    padding-top: 0; /* Reset any default padding */
+    background-color: var(--ocean-bg-primary);
+    color: var(--ocean-text-secondary);
+}
+
+/* Default text colors for dark mode */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--ocean-text-primary);
+}
+
+p, .text-muted {
+    color: var(--ocean-text-muted) !important;
+}
+
+small, .small {
+    color: var(--ocean-text-muted);
+}
+
+/* Responsive adjustments */
+@media (min-width: 992px) {
+    /* For larger screens, we could add hover behavior here if needed */
+}
+
+/* Loading spinner */
+#loadingSpinner {
+    margin-top: 5rem;
+}
+
+#loadingSpinner .spinner-border {
+    color: var(--ocean-lightest);
+}
+
+/* Page content styling - Dark Mode */
+.page-content {
+    background: var(--ocean-bg-card);
+    border-radius: 0.5rem;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--ocean-lightest);
+    border: 1px solid var(--ocean-border-secondary);
+}
+
+.page-header {
+    border-bottom: 2px solid var(--ocean-lightest);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+}
+
+.page-header h1, .page-header h2 {
+    color: var(--ocean-text-primary);
+}
+
+.page-content p, .page-content .lead {
+    color: var(--ocean-text-secondary);
+}
+
+/* Ocean theme overrides for Bootstrap components - Dark Mode */
+.text-primary {
+    color: var(--ocean-lightest) !important;
+}
+
+.bg-primary {
+    background-color: var(--ocean-darkest) !important;
+}
+
+.btn-primary {
+    background-color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+    color: var(--ocean-darkest);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--ocean-light);
+    border-color: var(--ocean-light);
+    color: var(--ocean-darkest);
+    box-shadow: 0 0 15px var(--ocean-glow);
+}
+
+.btn-outline-primary {
+    color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+    color: var(--ocean-darkest);
+}
+
+.badge.bg-primary {
+    background-color: var(--ocean-lightest) !important;
+    color: var(--ocean-darkest);
+}
+
+.alert-info {
+    color: var(--ocean-text-primary);
+    background-color: rgba(2, 166, 118, 0.15);
+    border-color: var(--ocean-border-primary);
+    border-left: 4px solid var(--ocean-lightest);
+}
+
+/* Dark mode Bootstrap component overrides */
+.card {
+    background-color: var(--ocean-bg-card) !important;
+    border-color: var(--ocean-border-secondary);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+    background-color: var(--ocean-bg-elevated) !important;
+    border-bottom-color: var(--ocean-border-primary);
+    color: var(--ocean-text-primary);
+}
+
+.card-body {
+    color: var(--ocean-text-secondary);
+}
+
+.card-title {
+    color: var(--ocean-text-primary) !important;
+}
+
+.table {
+    --bs-table-bg: var(--ocean-bg-card);
+    --bs-table-color: var(--ocean-text-secondary);
+    color: var(--ocean-text-secondary);
+}
+
+.table-light {
+    --bs-table-bg: var(--ocean-bg-elevated);
+    --bs-table-color: var(--ocean-text-primary);
+    color: var(--ocean-text-primary);
+}
+
+.list-group-item {
+    background-color: var(--ocean-bg-card);
+    border-color: var(--ocean-border-secondary);
+    color: var(--ocean-text-secondary);
+}
+
+.form-control {
+    background-color: var(--ocean-bg-elevated);
+    border-color: var(--ocean-border-secondary);
+    color: var(--ocean-text-primary);
+}
+
+.form-control:focus {
+    background-color: var(--ocean-bg-card);
+    border-color: var(--ocean-lightest);
+    box-shadow: 0 0 0 0.25rem var(--ocean-glow);
+    color: var(--ocean-text-primary);
+}
+
+.form-select {
+    background-color: var(--ocean-bg-elevated);
+    border-color: var(--ocean-border-secondary);
+    color: var(--ocean-text-primary);
+}
+
+.pagination .page-link {
+    background-color: var(--ocean-bg-card);
+    border-color: var(--ocean-border-secondary);
+    color: var(--ocean-lightest);
+}
+
+.pagination .page-link:hover {
+    background-color: var(--ocean-bg-elevated);
+    border-color: var(--ocean-border-primary);
+    color: var(--ocean-text-primary);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+    color: var(--ocean-darkest);
+}
+
+/* Additional styling for dark mode ocean theme */
+.btn-outline-secondary {
+    color: var(--ocean-text-muted);
+    border-color: var(--ocean-border-secondary);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--ocean-bg-elevated);
+    border-color: var(--ocean-border-primary);
+    color: var(--ocean-text-primary);
+}
+
+.btn-outline-success {
+    color: var(--ocean-light);
+    border-color: var(--ocean-light);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--ocean-light);
+    border-color: var(--ocean-light);
+    color: var(--ocean-darkest);
+}
+
+.btn-outline-info {
+    color: var(--ocean-medium);
+    border-color: var(--ocean-medium);
+}
+
+.btn-outline-info:hover {
+    background-color: var(--ocean-medium);
+    border-color: var(--ocean-medium);
+    color: var(--ocean-text-primary);
+}
+
+.btn-outline-warning {
+    color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+}
+
+.btn-outline-warning:hover {
+    background-color: var(--ocean-lightest);
+    border-color: var(--ocean-lightest);
+    color: var(--ocean-darkest);
+}
+
+/* Dark mode container styles */
+.container, .container-fluid {
+    color: var(--ocean-text-secondary);
+}
+
+/* Dark mode text styling overrides */
+.lead {
+    color: var(--ocean-text-secondary) !important;
+}
+
+/* Dark mode visual hierarchy */
+.fw-bold, .font-weight-bold {
+    color: var(--ocean-text-primary) !important;
+}
+
+/* Dark mode badge styles */
+.badge.bg-success {
+    background-color: var(--ocean-light) !important;
+    color: var(--ocean-darkest);
+}
+
+.badge.bg-warning {
+    background-color: var(--ocean-lightest) !important;
+    color: var(--ocean-darkest);
+}
+
+.badge.bg-danger {
+    background-color: #dc3545 !important;
+    color: white;
+}
+
+.badge.bg-info {
+    background-color: var(--ocean-medium) !important;
+    color: var(--ocean-text-primary);
+}
+
+.badge.bg-secondary {
+    background-color: var(--ocean-bg-elevated) !important;
+    color: var(--ocean-text-primary);
+}
+
+/* Dark mode tab and button styles */
+.nav-pills .nav-link {
+    background-color: var(--ocean-bg-card);
+    color: var(--ocean-text-secondary);
+    border: 1px solid var(--ocean-border-secondary);
+    margin: 0 0.25rem;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: var(--ocean-bg-elevated);
+    color: var(--ocean-text-primary);
+    border-color: var(--ocean-border-primary);
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--ocean-lightest) !important;
+    color: var(--ocean-darkest) !important;
+    border-color: var(--ocean-lightest);
+    box-shadow: 0 0 15px var(--ocean-glow);
+}
+
+/* Dark mode button group styles */
+.btn-check:checked + .btn-outline-primary {
+    background-color: var(--ocean-lightest) !important;
+    border-color: var(--ocean-lightest) !important;
+    color: var(--ocean-darkest) !important;
+    box-shadow: 0 0 10px var(--ocean-glow);
+}
+
+.btn-group .btn-outline-primary {
+    background-color: var(--ocean-bg-card);
+    border-color: var(--ocean-border-secondary);
+    color: var(--ocean-text-secondary);
+}
+
+.btn-group .btn-outline-primary:hover {
+    background-color: var(--ocean-bg-elevated);
+    border-color: var(--ocean-border-primary);
+    color: var(--ocean-text-primary);
+}
+
+/* Tab content styling */
+.tab-content {
+    background-color: transparent;
+}
+
+.tab-pane {
+    background-color: transparent;
+}
+
+/* Additional Bootstrap component overrides for dark mode */
+.list-unstyled li {
+    color: var(--ocean-text-secondary);
+}
+
+/* Ensure proper text colors in complex layouts */
+.card .nav-link {
+    color: var(--ocean-text-secondary);
+}
+
+.card .nav-link:hover,
+.card .nav-link.active {
+    color: var(--ocean-text-primary);
+}
+
+/* Hero Page Styles */
+.hero-page {
+    padding: 0;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, var(--ocean-darkest) 0%, var(--ocean-dark) 50%, var(--ocean-medium) 100%);
+    color: var(--ocean-text-light);
+    padding: 2rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.03)" points="0,1000 1000,0 1000,1000"/></svg>');
+    pointer-events: none;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.text-highlight {
+    color: var(--ocean-lightest);
+    text-shadow: 0 0 20px rgba(2, 166, 118, 0.5);
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: var(--ocean-text-muted);
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    margin-top: 2rem;
+}
+
+.hero-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.power-orb {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--ocean-lightest) 0%, var(--ocean-light) 50%, var(--ocean-medium) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 50px rgba(2, 166, 118, 0.3);
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.orb-inner {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: var(--ocean-darkest);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: var(--ocean-lightest);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); box-shadow: 0 0 50px rgba(2, 166, 118, 0.3); }
+    50% { transform: scale(1.05); box-shadow: 0 0 70px rgba(2, 166, 118, 0.5); }
+}
+
+.hero-stats {
+    display: flex;
+    gap: 2rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--ocean-lightest);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--ocean-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.features-section {
+    background: var(--ocean-bg-secondary);
+    border-top: 1px solid var(--ocean-border-secondary);
+}
+
+.section-title {
+    color: var(--ocean-text-primary);
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    color: var(--ocean-text-muted);
+    font-size: 1.1rem;
+}
+
+.feature-card {
+    background: var(--ocean-bg-card);
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid var(--ocean-border-secondary);
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4);
+    border-color: var(--ocean-lightest);
+    background: var(--ocean-bg-elevated);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4), 0 0 30px var(--ocean-glow);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--ocean-light), var(--ocean-lightest));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    color: var(--ocean-darkest);
+    box-shadow: 0 0 20px var(--ocean-glow);
+    font-weight: bold;
+}
+
+.feature-card h4 {
+    color: var(--ocean-text-primary);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: var(--ocean-text-secondary);
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.quote-section {
+    background: linear-gradient(45deg, var(--ocean-dark) 0%, var(--ocean-medium) 100%);
+    padding: 4rem 0;
+}
+
+.power-quote {
+    margin: 0;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.quote-text {
+    font-size: 2rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: var(--ocean-text-light);
+}
+
+.quote-author {
+    font-size: 1.1rem;
+    color: var(--ocean-lightest);
+    font-weight: 500;
+}
+
+/* Responsive adjustments for hero */
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-buttons {
+        text-align: center;
+    }
+    
+    .hero-buttons .btn {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+    
+    .power-orb {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .orb-inner {
+        width: 90px;
+        height: 90px;
+        font-size: 2rem;
+    }
+    
+    .hero-stats {
+        gap: 1rem;
+    }
+    
+    .quote-text {
+        font-size: 1.5rem;
+    }
+}
